@@ -13,8 +13,7 @@
 
 | Skill | 用途 | 状态 |
 |---|---|---|
-| self-evolving-skill | 给其他 Skill 做自进化改造：定类、诊断、补校验与评测、建纠错回流 | 计划收录 |
-| pgsql-schema | PGSQL 表结构变更与建表 DDL 生成（v2 含 validate_ddl.py 校验器） | 计划收录 |
+| [self-evolving-skill](self-evolving-skill/) | 给其他 Skill 做自进化改造：定类、诊断、补校验与评测、建纠错回流 | 已收录 |
 
 后续新增 Skill 时同步更新本表。
 
